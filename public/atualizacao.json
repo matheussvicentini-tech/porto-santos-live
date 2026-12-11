@@ -1,6 +1,6 @@
 {
-  "updatedAt": "10/12/2026 20:17:50",
-  "total": 490,
+  "updatedAt": "11/12/2026 10:25:27",
+  "total": 480,
   "errors": [
     "Santos Brasil — Lista de Atracação: nenhuma tabela reconhecida",
     "Santos Brasil API Lista de Atracação: 401 Client Error: Unauthorized for url: https://integraaquiapi.santosbrasil.com.br/listaAtracacao/listaAtracacaoGeral"
