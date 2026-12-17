@@ -4,7 +4,7 @@
     "name": "ALPHA-CRUCIS",
     "imo": "",
     "status": "Atracado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
@@ -14,7 +14,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "EVER-FINE",
@@ -28,7 +28,7 @@
     "terminal": "TECON III",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "FRATERNELLE",
@@ -42,7 +42,7 @@
     "terminal": "ARMAZEM 19",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "INDONESIAN-BULKER",
@@ -56,7 +56,7 @@
     "terminal": "ARMAZEM 12",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MAERSK-VENEZIA",
@@ -70,24 +70,21 @@
     "terminal": "BTP I",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MSC-LORENZA",
     "name": "MSC LORENZA",
     "imo": "",
     "status": "Atracado",
-    "eta": "13/11/2026",
-    "ata": "17/12/2026",
+    "eta": "",
+    "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON II",
-    "voyage": "5550/2026",
+    "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "sources": [
-      "APS — Atracações programadas"
-    ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "PRESIDENT-I",
@@ -101,7 +98,7 @@
     "terminal": "ALAMOA I",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "PROF-W-BESNARD",
@@ -115,7 +112,7 @@
     "terminal": "ARMAZEM 5",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "TIC-TAC",
@@ -129,7 +126,7 @@
     "terminal": "ARMAZEM 6",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "VSG-PIONEER",
@@ -143,35 +140,35 @@
     "terminal": "ULTRAFERTIL IV",
     "voyage": "",
     "source": "APS — Atracados Porto/Terminais",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09326512",
     "name": "AKTEA",
     "imo": "09326512",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ILHA",
     "voyage": "5640-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09292773",
     "name": "ALESSANDRO VOLTA",
     "imo": "09292773",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5562-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09225653",
@@ -185,7 +182,7 @@
     "terminal": "TECON",
     "voyage": "5376-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9225653",
@@ -193,41 +190,41 @@
     "imo": "9225653",
     "status": "Esperado",
     "eta": "10/11/2026",
-    "ata": "16/12/2026",
+    "ata": "18/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5376/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "07319008",
     "name": "ALPHA-CRUCIS",
     "imo": "07319008",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CAIS SABOO",
     "voyage": "2285-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09573206",
     "name": "ALPHARD",
     "imo": "09573206",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "3642-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09660358",
@@ -241,7 +238,7 @@
     "terminal": "ALAMOA",
     "voyage": "5614-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09787974",
@@ -255,21 +252,21 @@
     "terminal": "SABOO-CODESP",
     "voyage": "5800-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09603233",
     "name": "AMÉRICO VESPÚCIO",
     "imo": "09603233",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5762-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09705110",
@@ -283,35 +280,35 @@
     "terminal": "39",
     "voyage": "5572-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09994840",
     "name": "APPIA",
     "imo": "09994840",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-USIMINAS",
     "voyage": "4423-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09516222",
     "name": "ARENDAL",
     "imo": "09516222",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5785-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09717694",
@@ -325,35 +322,21 @@
     "terminal": "TGG",
     "voyage": "5771-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9717694",
-    "name": "ARGONAUT",
-    "imo": "9717694",
-    "status": "Esperado",
-    "eta": "12/11/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TGG",
-    "voyage": "5771/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09859791",
     "name": "AVRA",
     "imo": "09859791",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "5511-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09911733",
@@ -367,21 +350,35 @@
     "terminal": "35/37",
     "voyage": "5832-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "9911733",
+    "name": "AZALEA",
+    "imo": "9911733",
+    "status": "Esperado",
+    "eta": "17/12/2026 07:00:00",
+    "ata": "18/12/2026",
+    "etb": "",
+    "atb": "",
+    "terminal": "371",
+    "voyage": "5832/2026",
+    "source": "APS — Atracações programadas",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09838228",
     "name": "BANIYAS",
     "imo": "09838228",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "4206-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09288370",
@@ -395,7 +392,7 @@
     "terminal": "ALA.-I.B.",
     "voyage": "5831-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09625384",
@@ -409,7 +406,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5410-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01083449",
@@ -423,7 +420,7 @@
     "terminal": "16/17-19",
     "voyage": "5728-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09810355",
@@ -437,7 +434,35 @@
     "terminal": "CODESP-TECONDI",
     "voyage": "5525-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "9810355",
+    "name": "BBC CLARA",
+    "imo": "9810355",
+    "status": "Esperado",
+    "eta": "10/11/2026",
+    "ata": "18/12/2026",
+    "etb": "",
+    "atb": "",
+    "terminal": "SABOO4/CORTE",
+    "voyage": "5525/2026",
+    "source": "APS — Atracações programadas",
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09705342",
+    "name": "BBG NOVA",
+    "imo": "09705342",
+    "status": "Esperado",
+    "eta": "23/12/2026 08:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "16/17-19",
+    "voyage": "5868-2 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09791999",
@@ -451,21 +476,7 @@
     "terminal": "TGG",
     "voyage": "5652-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9791999",
-    "name": "BELAFONTE",
-    "imo": "9791999",
-    "status": "Esperado",
-    "eta": "13/12/2026 05:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TGG",
-    "voyage": "5652/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01049285",
@@ -479,7 +490,7 @@
     "terminal": "19",
     "voyage": "5797-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "1049285",
@@ -487,13 +498,13 @@
     "imo": "1049285",
     "status": "Esperado",
     "eta": "15/11/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "19",
     "voyage": "5797/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09725574",
@@ -507,7 +518,7 @@
     "terminal": "TERMAG",
     "voyage": "5755-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09404429",
@@ -521,7 +532,7 @@
     "terminal": "23",
     "voyage": "5573-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09393010",
@@ -535,7 +546,7 @@
     "terminal": "ILHA",
     "voyage": "5643-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09828211",
@@ -549,7 +560,7 @@
     "terminal": "ALA.-I.B.-DOW",
     "voyage": "5812-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09168635",
@@ -563,7 +574,7 @@
     "terminal": "ALA.-I.B.-DOW",
     "voyage": "5504-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01075600",
@@ -577,35 +588,21 @@
     "terminal": "ALAMOA",
     "voyage": "5537-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "1075600",
-    "name": "BOW OCELOT",
-    "imo": "1075600",
-    "status": "Esperado",
-    "eta": "17/12/2026 06:00:00",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "ALAMOA 3/4",
-    "voyage": "5537/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09790658",
     "name": "BOW PERFORMER",
     "imo": "09790658",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ILHA",
     "voyage": "5763-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01082380",
@@ -619,21 +616,21 @@
     "terminal": "ILHA",
     "voyage": "5727-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09989223",
     "name": "BOW TIGER",
     "imo": "09989223",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ILHA",
     "voyage": "5713-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09519119",
@@ -647,7 +644,7 @@
     "terminal": "TEVI",
     "voyage": "5776-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09723253",
@@ -661,21 +658,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "5462-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BRITOU12",
     "name": "BRITOU12",
     "imo": "",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "9003-8 2025",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09674218",
@@ -689,7 +686,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5359-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09861251",
@@ -703,7 +700,7 @@
     "terminal": "35/37",
     "voyage": "5556-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09633965",
@@ -717,35 +714,35 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5393-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09777175",
     "name": "CAPE ARTEMISIO",
     "imo": "09777175",
     "status": "Esperado",
-    "eta": "16/12/2026 03:00:00",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5736-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09629677",
     "name": "CAPE BYRON",
     "imo": "09629677",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "5742-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09727613",
@@ -759,21 +756,7 @@
     "terminal": "TECON",
     "voyage": "5567-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9727613",
-    "name": "CAPE KORTIA",
-    "imo": "9727613",
-    "status": "Esperado",
-    "eta": "15/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP/TECON/EMBRAPORT",
-    "voyage": "5567/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09719874",
@@ -787,7 +770,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5435-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09969869",
@@ -801,7 +784,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5388-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09424039",
@@ -815,49 +798,63 @@
     "terminal": "AGEO(ILHA)",
     "voyage": "5701-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "9424039",
+    "name": "CASTILLO DE HERRERA (REB)",
+    "imo": "9424039",
+    "status": "Esperado",
+    "eta": "13/12/2026",
+    "ata": "18/12/2026",
+    "etb": "",
+    "atb": "",
+    "terminal": "IBBC/IBOE/AGEO",
+    "voyage": "5701/2026",
+    "source": "APS — Atracações programadas",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09555967",
     "name": "CAUÊ",
     "imo": "09555967",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "4716-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09360441",
     "name": "CERRADO",
     "imo": "09360441",
     "status": "Esperado",
-    "eta": "17/12/2026 19:00:00",
+    "eta": "16/12/2026 16:12:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ILHA",
     "voyage": "5828-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09476812",
     "name": "CHARLINE",
     "imo": "09476812",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5517-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09416381",
@@ -871,21 +868,21 @@
     "terminal": "ALAMOA",
     "voyage": "5011-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09836452",
     "name": "CLYDE",
     "imo": "09836452",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5786-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09356696",
@@ -899,7 +896,7 @@
     "terminal": "TECON",
     "voyage": "5782-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9356696",
@@ -907,27 +904,27 @@
     "imo": "9356696",
     "status": "Esperado",
     "eta": "17/12/2026",
-    "ata": "16/12/2026",
+    "ata": "18/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5782/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09996678",
     "name": "CMA CGM IRON",
     "imo": "09996678",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "3415-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09729099",
@@ -941,7 +938,7 @@
     "terminal": "TECON",
     "voyage": "5836-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09679907",
@@ -955,35 +952,21 @@
     "terminal": "TEV-BTP",
     "voyage": "5851-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9406635",
-    "name": "CMA CGM RABELAIS",
-    "imo": "9406635",
-    "status": "Esperado",
-    "eta": "06/12/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP/TECON/EMBRAPORT",
-    "voyage": "5586/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09649835",
     "name": "CMA CGM SANTOS (REB)",
     "imo": "09649835",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5672-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09996769",
@@ -997,7 +980,7 @@
     "terminal": "TECON",
     "voyage": "5718-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9996769",
@@ -1005,13 +988,13 @@
     "imo": "9996769",
     "status": "Esperado",
     "eta": "12/11/2026",
-    "ata": "16/12/2026",
+    "ata": "18/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5718/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09687526",
@@ -1025,21 +1008,21 @@
     "terminal": "TECON",
     "voyage": "5378-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09947263",
     "name": "CORNALIN",
     "imo": "09947263",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "15",
     "voyage": "5458-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09448774",
@@ -1053,7 +1036,7 @@
     "terminal": "TECON",
     "voyage": "5835-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09945887",
@@ -1067,21 +1050,21 @@
     "terminal": "TECON",
     "voyage": "5745-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09881653",
     "name": "COSCO SHIPPING HONOR",
     "imo": "09881653",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "12/12/2026 11:30:00",
     "ata": "",
     "etb": "",
     "atb": "",
-    "terminal": "TEVI",
-    "voyage": "4401-3 2026",
+    "terminal": "35/37",
+    "voyage": "5777-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9881653",
@@ -1089,13 +1072,13 @@
     "imo": "9881653",
     "status": "Esperado",
     "eta": "11/11/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "352",
     "voyage": "5777/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09872169",
@@ -1109,7 +1092,7 @@
     "terminal": "35/37",
     "voyage": "5485-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9872169",
@@ -1117,27 +1100,27 @@
     "imo": "9872169",
     "status": "Esperado",
     "eta": "04/12/2026 09:00:00",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "352",
     "voyage": "5485/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09872195",
     "name": "COSCO SHIPPING PENG CHENG",
     "imo": "09872195",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "4363-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09945875",
@@ -1151,7 +1134,7 @@
     "terminal": "TECON",
     "voyage": "5746-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09731951",
@@ -1165,21 +1148,7 @@
     "terminal": "TECON",
     "voyage": "5744-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "COSTA-DIADEMA",
-    "name": "COSTA DIADEMA",
-    "imo": "",
-    "status": "Esperado",
-    "eta": "17/12/2026",
-    "ata": "",
-    "etb": "",
-    "atb": "",
-    "terminal": "PASSAGEIROS",
-    "voyage": "3839-5 2026",
-    "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09727314",
@@ -1193,7 +1162,7 @@
     "terminal": "39",
     "voyage": "5719-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9727314",
@@ -1201,13 +1170,13 @@
     "imo": "9727314",
     "status": "Esperado",
     "eta": "15/11/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "39",
     "voyage": "5719/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01051862",
@@ -1221,7 +1190,7 @@
     "terminal": "35/37",
     "voyage": "5477-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01048346",
@@ -1235,21 +1204,7 @@
     "terminal": "EPORT 2",
     "voyage": "5486-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "1048346",
-    "name": "CSPC JADE",
-    "imo": "1048346",
-    "status": "Esperado",
-    "eta": "05/12/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "EMBRAPORT",
-    "voyage": "5486/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01052024",
@@ -1263,7 +1218,7 @@
     "terminal": "35/37",
     "voyage": "5080-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01053303",
@@ -1277,7 +1232,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5548-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "1053303",
@@ -1285,13 +1240,13 @@
     "imo": "1053303",
     "status": "Esperado",
     "eta": "09/12/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "EMBRAPORT",
     "voyage": "5548/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01015313",
@@ -1305,7 +1260,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5361-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09723241",
@@ -1319,21 +1274,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "5833-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09697222",
     "name": "DART",
     "imo": "09697222",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "4518-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09948293",
@@ -1347,7 +1302,7 @@
     "terminal": "ILHA",
     "voyage": "5577-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09841201",
@@ -1361,7 +1316,7 @@
     "terminal": "35/37",
     "voyage": "5764-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9841201",
@@ -1369,27 +1324,27 @@
     "imo": "9841201",
     "status": "Esperado",
     "eta": "11/12/2026 13:00:00",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "37",
     "voyage": "5764/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999320",
     "name": "DONA ISA",
     "imo": "09999320",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "AGEO(ILHA)",
     "voyage": "5336-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09840659",
@@ -1403,49 +1358,35 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5801-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9840659",
-    "name": "DOUKATO",
-    "imo": "9840659",
-    "status": "Esperado",
-    "eta": "15/11/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TIPLAM P/ 16/17/19",
-    "voyage": "5801/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999304",
     "name": "DRATEC XXI",
     "imo": "09999304",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "4537-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999207",
     "name": "DRATEC XXII",
     "imo": "09999207",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "4538-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09635743",
@@ -1459,7 +1400,7 @@
     "terminal": "CAIS SABOO",
     "voyage": "5471-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09143556",
@@ -1473,7 +1414,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5396-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09701267",
@@ -1487,7 +1428,7 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5843-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9701267",
@@ -1501,7 +1442,7 @@
     "terminal": "TIPLAM 1/4",
     "voyage": "5843/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09384318",
@@ -1515,7 +1456,7 @@
     "terminal": "CAIS SABOO",
     "voyage": "5609-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9384318",
@@ -1523,13 +1464,13 @@
     "imo": "9384318",
     "status": "Esperado",
     "eta": "16/12/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
-    "terminal": "SABOO4/CORTE/VALONGO",
+    "terminal": "SABOO4/VALONGO/CORTE",
     "voyage": "5609/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09713959",
@@ -1543,7 +1484,7 @@
     "terminal": "TEAG/38",
     "voyage": "5760-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9713959",
@@ -1551,13 +1492,13 @@
     "imo": "9713959",
     "status": "Esperado",
     "eta": "15/11/2026",
-    "ata": "16/12/2026",
+    "ata": "18/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "TEAG",
     "voyage": "5760/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09200706",
@@ -1571,7 +1512,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5554-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09735452",
@@ -1585,7 +1526,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5660-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01049338",
@@ -1599,7 +1540,7 @@
     "terminal": "23",
     "voyage": "5068-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09852779",
@@ -1613,7 +1554,7 @@
     "terminal": "38",
     "voyage": "5596-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09697856",
@@ -1627,21 +1568,7 @@
     "terminal": "20/21",
     "voyage": "5558-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9574860",
-    "name": "FINCH ARROW",
-    "imo": "9574860",
-    "status": "Esperado",
-    "eta": "22/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "EMBRAPORT/32",
-    "voyage": "5329/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09345893",
@@ -1655,91 +1582,77 @@
     "terminal": "DOW",
     "voyage": "5824-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09845180",
     "name": "FPMC 36",
     "imo": "09845180",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
-    "voyage": "3767-4 2026",
+    "voyage": "3667-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09841196",
     "name": "FRANCESCO",
     "imo": "09841196",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "39",
     "voyage": "5748-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9841196",
-    "name": "FRANCESCO",
-    "imo": "9841196",
-    "status": "Esperado",
-    "eta": "18/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "39",
-    "voyage": "5748/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01100649",
     "name": "GARNET",
     "imo": "01100649",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5783-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09391361",
     "name": "GAVI C",
     "imo": "09391361",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "4301-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09458157",
     "name": "GAZ SYNERGY",
     "imo": "09458157",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5363-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09888027",
@@ -1753,7 +1666,7 @@
     "terminal": "USIMINAS",
     "voyage": "5543-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09391567",
@@ -1767,7 +1680,7 @@
     "terminal": "TEVI",
     "voyage": "5749-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9391567",
@@ -1778,10 +1691,10 @@
     "ata": "17/12/2026",
     "etb": "",
     "atb": "",
-    "terminal": "TEV",
+    "terminal": "39",
     "voyage": "5749/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09703514",
@@ -1795,21 +1708,35 @@
     "terminal": "CAIS SABOO",
     "voyage": "5451-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "9703514",
+    "name": "GENTLE SEAS",
+    "imo": "9703514",
+    "status": "Esperado",
+    "eta": "28/11/2026 08:00:00",
+    "ata": "17/12/2026",
+    "etb": "",
+    "atb": "",
+    "terminal": "TIPLAM 1/4",
+    "voyage": "5451/2026",
+    "source": "APS — Atracações programadas",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09311191",
     "name": "GEOLASK S",
     "imo": "09311191",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TERMAG",
     "voyage": "5333-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09502647",
@@ -1823,7 +1750,35 @@
     "terminal": "12A-13/14-20/21",
     "voyage": "5844-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "9502647",
+    "name": "GEORGIA S",
+    "imo": "9502647",
+    "status": "Esperado",
+    "eta": "18/12/2026",
+    "ata": "18/12/2026",
+    "etb": "",
+    "atb": "",
+    "terminal": "20/21",
+    "voyage": "5844/2026",
+    "source": "APS — Atracações programadas",
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09687100",
+    "name": "GLOBE ALIKI",
+    "imo": "09687100",
+    "status": "Esperado",
+    "eta": "21/12/2026",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "ULTRAFERTIL",
+    "voyage": "5867-6 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09476721",
@@ -1837,7 +1792,7 @@
     "terminal": "TEVI",
     "voyage": "5827-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09321031",
@@ -1851,7 +1806,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5855-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09530979",
@@ -1865,7 +1820,7 @@
     "terminal": "CAIS SABOO",
     "voyage": "5571-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09437919",
@@ -1879,7 +1834,7 @@
     "terminal": "SABOO-TEV",
     "voyage": "5594-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09672088",
@@ -1893,21 +1848,35 @@
     "terminal": "CAIS SABOO",
     "voyage": "5597-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "9672088",
-    "name": "GRANDE LAGOS",
-    "imo": "9672088",
+    "id": "09246580",
+    "name": "GRANDE NIGERIA",
+    "imo": "09246580",
     "status": "Esperado",
-    "eta": "15/11/2026",
-    "ata": "16/12/2026",
+    "eta": "24/12/2026 04:00:00",
+    "ata": "",
     "etb": "",
     "atb": "",
-    "terminal": "VALONGO/TEV",
-    "voyage": "5597/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "terminal": "CAIS SABOO",
+    "voyage": "5865-3 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09437945",
+    "name": "GRANDE SIERRA LEONE",
+    "imo": "09437945",
+    "status": "Esperado",
+    "eta": "27/12/2026 04:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "CAIS SABOO",
+    "voyage": "5866-0 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01027366",
@@ -1921,7 +1890,7 @@
     "terminal": "35/37",
     "voyage": "5501-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09976434",
@@ -1935,7 +1904,7 @@
     "terminal": "35/37",
     "voyage": "5811-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09976472",
@@ -1949,7 +1918,7 @@
     "terminal": "12A-13/14-20/21",
     "voyage": "5864-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09926245",
@@ -1963,7 +1932,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5758-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09256482",
@@ -1977,49 +1946,49 @@
     "terminal": "B.T.P. 1",
     "voyage": "5858-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GUAPORE",
     "name": "GUAPORE",
     "imo": "",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "27",
     "voyage": "9004-6 2024",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09598218",
     "name": "GUO HAI LIAN 802",
     "imo": "09598218",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CUTRALE",
     "voyage": "5829-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09160449",
     "name": "HAM 316",
     "imo": "09160449",
     "status": "Esperado",
-    "eta": "16/12/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "5814-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09998523",
@@ -2033,21 +2002,21 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5846-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09286619",
     "name": "HOANH SON PLANET",
     "imo": "09286619",
     "status": "Esperado",
-    "eta": "18/12/2026 12:00:00",
+    "eta": "18/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
-    "terminal": "39",
+    "terminal": "ULTRAFERTIL",
     "voyage": "5819-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09762962",
@@ -2061,21 +2030,21 @@
     "terminal": "TRSP",
     "voyage": "2710-2 2024",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09347554",
     "name": "HYUNDAI FAITH",
     "imo": "09347554",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "15/12/2026 10:00:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
-    "voyage": "5792-6 2026",
+    "voyage": "5789-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9347554",
@@ -2083,27 +2052,27 @@
     "imo": "9347554",
     "status": "Esperado",
     "eta": "14/11/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "EMBRAPORT",
     "voyage": "5789/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09700677",
     "name": "IDEE FIXE",
     "imo": "09700677",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "5766-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09791951",
@@ -2117,7 +2086,7 @@
     "terminal": "USIMINAS",
     "voyage": "5845-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09626663",
@@ -2131,7 +2100,7 @@
     "terminal": "16/17-19",
     "voyage": "5726-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9626663",
@@ -2139,13 +2108,13 @@
     "imo": "9626663",
     "status": "Esperado",
     "eta": "11/12/2026 19:00:00",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "16/17/19",
     "voyage": "5726/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09079212",
@@ -2159,7 +2128,7 @@
     "terminal": "TEVI",
     "voyage": "5778-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09530632",
@@ -2173,7 +2142,7 @@
     "terminal": "TGG",
     "voyage": "5743-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09900203",
@@ -2187,7 +2156,7 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5576-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9900203",
@@ -2198,10 +2167,10 @@
     "ata": "17/12/2026",
     "etb": "",
     "atb": "",
-    "terminal": "TIPLAM",
+    "terminal": "TIPLAM 1/4",
     "voyage": "5576/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09796195",
@@ -2215,7 +2184,7 @@
     "terminal": "TERMAG",
     "voyage": "5317-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09582532",
@@ -2229,35 +2198,35 @@
     "terminal": "TGG",
     "voyage": "5690-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09567154",
     "name": "IRENE MADIAS",
     "imo": "09567154",
     "status": "Esperado",
-    "eta": "16/12/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SUG.26",
     "voyage": "5791-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09836440",
     "name": "ISABELLA M II",
     "imo": "09836440",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5452-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09413523",
@@ -2271,7 +2240,7 @@
     "terminal": "ALAMOA",
     "voyage": "5613-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9413523",
@@ -2279,55 +2248,55 @@
     "imo": "9413523",
     "status": "Esperado",
     "eta": "12/11/2026",
-    "ata": "17/12/2026",
+    "ata": "18/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA 1/2",
     "voyage": "5613/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "JANSENU11",
     "name": "JANSENU11",
     "imo": "",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "9002-1 2025",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09529530",
     "name": "JAPIN ARROW",
     "imo": "09529530",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026 09:00:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5516-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9529530",
     "name": "JAPIN ARROW",
     "imo": "9529530",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "EMBRAPORT",
     "voyage": "5516/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09349540",
@@ -2341,35 +2310,35 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5400-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09523213",
     "name": "JI XIAN FENG",
     "imo": "09523213",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ULTRAFERTIL",
     "voyage": "5780-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09489924",
     "name": "JOSÉ ALENCAR",
     "imo": "09489924",
     "status": "Esperado",
-    "eta": "16/12/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5691-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09338814",
@@ -2383,35 +2352,35 @@
     "terminal": "ILHA",
     "voyage": "5559-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09950911",
     "name": "KANKO MARU",
     "imo": "09950911",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TGG",
     "voyage": "3466-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09291121",
     "name": "KAVO ALKYON",
     "imo": "09291121",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "12A-13/14-20/21",
     "voyage": "4414-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09454204",
@@ -2425,7 +2394,7 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5503-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9454204",
@@ -2433,13 +2402,13 @@
     "imo": "9454204",
     "status": "Esperado",
     "eta": "10/12/2026",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "16/17/19",
     "voyage": "5503/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09496185",
@@ -2453,7 +2422,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5863-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09405904",
@@ -2467,7 +2436,7 @@
     "terminal": "ILHA",
     "voyage": "5494-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09594236",
@@ -2481,21 +2450,21 @@
     "terminal": "29/30",
     "voyage": "5563-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01081831",
     "name": "KOTA ELOK",
     "imo": "01081831",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5617-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09968865",
@@ -2509,49 +2478,49 @@
     "terminal": "TECON",
     "voyage": "5840-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09502855",
     "name": "KOUROS QUEEN",
     "imo": "09502855",
     "status": "Esperado",
-    "eta": "17/12/2026 12:00:00",
+    "eta": "16/12/2026 21:00:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TEG",
     "voyage": "5809-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09768007",
     "name": "LAEM CHABANG EXPRESS",
     "imo": "09768007",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "06/12/2026 21:00:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
-    "voyage": "5680-3 2026",
+    "voyage": "5427-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09307243",
     "name": "LE HAVRE",
     "imo": "09307243",
     "status": "Esperado",
-    "eta": "16/12/2026 14:50:00",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5738-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09451240",
@@ -2565,7 +2534,7 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5849-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09961972",
@@ -2579,7 +2548,7 @@
     "terminal": "TECON",
     "voyage": "5604-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09471886",
@@ -2593,7 +2562,7 @@
     "terminal": "TECON",
     "voyage": "5534-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09351799",
@@ -2607,21 +2576,7 @@
     "terminal": "TECON",
     "voyage": "5605-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9351799",
-    "name": "LOG-IN PANTANAL (REB)",
-    "imo": "9351799",
-    "status": "Esperado",
-    "eta": "16/12/2026 18:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TECON",
-    "voyage": "5531/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09852365",
@@ -2635,7 +2590,21 @@
     "terminal": "TECON",
     "voyage": "5606-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09327669",
+    "name": "LOG-IN RESILIENTE (REB)",
+    "imo": "09327669",
+    "status": "Esperado",
+    "eta": "28/12/2026 15:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TECON",
+    "voyage": "5874-2 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09631125",
@@ -2649,35 +2618,35 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5381-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999277",
     "name": "M AVEIRO",
     "imo": "09999277",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "4718-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MACA",
     "name": "MACA",
     "imo": "",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "27",
     "voyage": "9012-7 2025",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09964510",
@@ -2691,7 +2660,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5806-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09694581",
@@ -2705,21 +2674,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "5409-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09431317",
     "name": "MAERSK KATALIN",
     "imo": "09431317",
     "status": "Esperado",
-    "eta": "16/12/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5796-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09527063",
@@ -2733,7 +2702,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5423-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09526942",
@@ -2747,7 +2716,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5425-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09527051",
@@ -2761,21 +2730,21 @@
     "terminal": "TECON",
     "voyage": "5368-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09447768",
     "name": "MAERSK MALAGA",
     "imo": "09447768",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5669-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09348065",
@@ -2789,7 +2758,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5390-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "9348065",
@@ -2797,13 +2766,13 @@
     "imo": "9348065",
     "status": "Esperado",
     "eta": "16/12/2026 05:00:00",
-    "ata": "16/12/2026",
+    "ata": "17/12/2026",
     "etb": "",
     "atb": "",
     "terminal": "EMBRAPORT",
     "voyage": "5390/2026",
     "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09348053",
@@ -2817,7 +2786,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5386-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09786097",
@@ -2831,21 +2800,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5417-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9786097",
-    "name": "MAERSK PANGANI",
-    "imo": "9786097",
-    "status": "Esperado",
-    "eta": "20/12/2026 17:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "EMBRAPORT",
-    "voyage": "5417/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09632480",
@@ -2859,7 +2814,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5416-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09717216",
@@ -2873,7 +2828,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5401-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09555151",
@@ -2887,49 +2842,35 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5553-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9555151",
-    "name": "MALAMIR",
-    "imo": "9555151",
-    "status": "Esperado",
-    "eta": "06/12/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TIPLAM 1/4",
-    "voyage": "5553/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09763045",
     "name": "MANTA ANADOLU",
     "imo": "09763045",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5656-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09789726",
     "name": "MANTA BEYOGLU",
     "imo": "09789726",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5561-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09247754",
@@ -2943,7 +2884,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5794-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01043932",
@@ -2957,35 +2898,21 @@
     "terminal": "20/21",
     "voyage": "5717-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "1043932",
-    "name": "MARINOULA",
-    "imo": "1043932",
-    "status": "Esperado",
-    "eta": "16/12/2026 07:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "20/21",
-    "voyage": "5717/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MARIOSEIXAS",
     "name": "MARIOSEIXAS",
     "imo": "",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "27",
     "voyage": "9016-2 2025",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09985796",
@@ -2999,7 +2926,7 @@
     "terminal": "38",
     "voyage": "5730-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09366108",
@@ -3013,21 +2940,21 @@
     "terminal": "12A-13/14-20/21",
     "voyage": "5492-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09401075",
     "name": "MELINA",
     "imo": "09401075",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "4913-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09491989",
@@ -3041,21 +2968,7 @@
     "terminal": "16/17-19",
     "voyage": "5442-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9491989",
-    "name": "MELISSUS",
-    "imo": "9491989",
-    "status": "Esperado",
-    "eta": "13/12/2026 12:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "19",
-    "voyage": "5442/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09539494",
@@ -3069,35 +2982,21 @@
     "terminal": "TECON",
     "voyage": "5584-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9539494",
-    "name": "MERCOSUL GUARUJÁ (CMA CGM",
-    "imo": "9539494",
-    "status": "Esperado",
-    "eta": "16/12/2026 05:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TECON",
-    "voyage": "5584/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09697002",
     "name": "MERCOSUL ITAJAÍ",
     "imo": "09697002",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5770-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09356153",
@@ -3111,21 +3010,35 @@
     "terminal": "TECON",
     "voyage": "5815-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09356141",
+    "name": "MERCOSUL SUAPE",
+    "imo": "09356141",
+    "status": "Esperado",
+    "eta": "22/12/2026 12:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TECON",
+    "voyage": "5875-9 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09424895",
     "name": "MERCURIUS",
     "imo": "09424895",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "5337-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09723992",
@@ -3139,21 +3052,21 @@
     "terminal": "30/31",
     "voyage": "5319-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09979046",
     "name": "MOUNT HOOD",
     "imo": "09979046",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "5682-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09780158",
@@ -3167,7 +3080,7 @@
     "terminal": "TEG",
     "voyage": "5847-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09770751",
@@ -3181,21 +3094,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "5522-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09605279",
     "name": "MSC AMALFI",
     "imo": "09605279",
     "status": "Esperado",
-    "eta": "16/12/2026 15:15:00",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5637-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09360764",
@@ -3209,21 +3122,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "5861-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09770749",
     "name": "MSC BIANCA",
     "imo": "09770749",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P./TECON",
     "voyage": "4022-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09289087",
@@ -3237,7 +3150,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "4992-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09705005",
+    "name": "MSC CATERINA",
+    "imo": "09705005",
+    "status": "Esperado",
+    "eta": "30/12/2026 21:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TECON",
+    "voyage": "5876-5 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09605231",
@@ -3251,21 +3178,21 @@
     "terminal": "B.T.P. 1",
     "voyage": "5507-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "9605231",
-    "name": "MSC DAKAR X",
-    "imo": "9605231",
+    "id": "09927287",
+    "name": "MSC DARIA",
+    "imo": "09927287",
     "status": "Esperado",
-    "eta": "12/11/2026",
-    "ata": "16/12/2026",
+    "eta": "27/12/2026 14:00:00",
+    "ata": "",
     "etb": "",
     "atb": "",
-    "terminal": "BTP/TECON/EMBRAPORT",
-    "voyage": "5507/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "terminal": "B.T.P. 1",
+    "voyage": "5873-6 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MSC-DIVINA",
@@ -3279,21 +3206,21 @@
     "terminal": "PASSAGEIROS",
     "voyage": "5058-- 2026",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09444285",
     "name": "MSC DUBAI VII",
     "imo": "09444285",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "3760-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09962562",
@@ -3307,7 +3234,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5740-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09181651",
@@ -3321,49 +3248,35 @@
     "terminal": "B.T.P. 1",
     "voyage": "5860-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01016666",
     "name": "MSC INSA",
     "imo": "01016666",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "4486-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09466972",
     "name": "MSC JAGUAR IX",
     "imo": "09466972",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5566-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9466972",
-    "name": "MSC JAGUAR IX",
-    "imo": "9466972",
-    "status": "Esperado",
-    "eta": "18/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP/TECON/EMBRAPORT",
-    "voyage": "5566/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01031226",
@@ -3377,77 +3290,63 @@
     "terminal": "B.T.P. 1",
     "voyage": "5857-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9962598",
-    "name": "MSC LORENZA",
-    "imo": "9962598",
-    "status": "Esperado",
-    "eta": "13/11/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TECON 2 P/ BTP",
-    "voyage": "5550/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01031173",
     "name": "MSC MARIA MARILYN X",
     "imo": "01031173",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TECON",
     "voyage": "5535-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01016721",
     "name": "MSC MIGSAN",
     "imo": "01016721",
     "status": "Esperado",
-    "eta": "16/12/2026 20:01:00",
+    "eta": "16/12/2026 21:00:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5638-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "MSC-MUSICA",
-    "name": "MSC MUSICA",
-    "imo": "",
-    "status": "Esperado",
-    "eta": "17/12/2026 08:00:00",
-    "ata": "",
-    "etb": "",
-    "atb": "",
-    "terminal": "PASSAGEIROS",
-    "voyage": "5103-6 2026",
-    "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09278155",
     "name": "MSC NERISSA V",
     "imo": "09278155",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5053-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09785457",
+    "name": "MSC RAYSHMI",
+    "imo": "09785457",
+    "status": "Esperado",
+    "eta": "31/12/2026 06:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TECON",
+    "voyage": "5877-1 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09979008",
@@ -3461,7 +3360,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5737-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MSC-SEAVIEW",
@@ -3475,7 +3374,7 @@
     "terminal": "PASSAGEIROS",
     "voyage": "4966-- 2026",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09168867",
@@ -3489,7 +3388,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5739-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MSC-VIRTUOSA",
@@ -3503,35 +3402,35 @@
     "terminal": "PASSAGEIROS",
     "voyage": "5030-9 2026",
     "source": "APS — Navios esperados: Passageiros",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09288409",
     "name": "MSC YAMUNA VI",
     "imo": "09288409",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "4990-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999322",
     "name": "MUTUCA",
     "imo": "09999322",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "5047-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09612791",
@@ -3545,7 +3444,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5821-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09612765",
@@ -3559,21 +3458,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5384-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9612765",
-    "name": "NC BREDA (REB S/L)",
-    "imo": "9612765",
-    "status": "Esperado",
-    "eta": "17/12/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "EMBRAPORT",
-    "voyage": "5384/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09612789",
@@ -3587,7 +3472,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5434-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09612777",
@@ -3601,7 +3486,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5802-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09673630",
@@ -3615,7 +3500,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5418-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09705304",
@@ -3629,7 +3514,7 @@
     "terminal": "SAIPEN",
     "voyage": "5107-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09290464",
@@ -3643,7 +3528,7 @@
     "terminal": "TECON",
     "voyage": "5370-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09337688",
@@ -3657,7 +3542,7 @@
     "terminal": "TECON",
     "voyage": "5838-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09841952",
@@ -3671,21 +3556,21 @@
     "terminal": "TERMAG",
     "voyage": "5334-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01024039",
     "name": "OKEANIS",
     "imo": "01024039",
     "status": "Esperado",
-    "eta": "17/12/2026 07:00:00",
+    "eta": "17/12/2026 06:45:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "20/21",
     "voyage": "5756-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09937347",
@@ -3699,21 +3584,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5426-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9937347",
-    "name": "ONE MAGDALENA",
-    "imo": "9937347",
-    "status": "Esperado",
-    "eta": "13/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP/TECON/EMBRAPORT",
-    "voyage": "5426/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09675406",
@@ -3727,35 +3598,21 @@
     "terminal": "CUTRALE",
     "voyage": "5790-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09342580",
     "name": "ORANGE SUN",
     "imo": "09342580",
     "status": "Esperado",
-    "eta": "16/12/2026 15:00:00",
+    "eta": "16/12/2026 15:54:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CUTRALE",
     "voyage": "5579-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9342580",
-    "name": "ORANGE SUN",
-    "imo": "9342580",
-    "status": "Esperado",
-    "eta": "16/12/2026 15:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "CUTRALE",
-    "voyage": "5579/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09663099",
@@ -3769,21 +3626,21 @@
     "terminal": "CODESP-RUA",
     "voyage": "5328-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09872975",
     "name": "OSHIMA JAPAN",
     "imo": "09872975",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ULTRAFERTIL",
     "voyage": "5270-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09018646",
@@ -3797,35 +3654,35 @@
     "terminal": "29",
     "voyage": "5639-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09788552",
     "name": "PACIFIC JASPER",
     "imo": "09788552",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
-    "voyage": "5787-2 2026",
+    "voyage": "4542-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09194880",
     "name": "PARAGON",
     "imo": "09194880",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "16/12/2026 16:50:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "23",
     "voyage": "5775-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09611280",
@@ -3839,7 +3696,7 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5720-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09569956",
@@ -3853,7 +3710,7 @@
     "terminal": "CAIS SABOO",
     "voyage": "5327-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01064209",
@@ -3867,21 +3724,7 @@
     "terminal": "35/37",
     "voyage": "5557-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "1064209",
-    "name": "PETALAS",
-    "imo": "1064209",
-    "status": "Esperado",
-    "eta": "05/12/2026 08:00:00",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "37",
-    "voyage": "5557/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09607083",
@@ -3895,21 +3738,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5460-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9607083",
-    "name": "PETREL ARROW",
-    "imo": "9607083",
-    "status": "Esperado",
-    "eta": "17/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "EMBRAPORT",
-    "voyage": "5460/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09902263",
@@ -3923,21 +3752,21 @@
     "terminal": "12A-13/14-20/21",
     "voyage": "5723-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999311",
     "name": "PIAUI",
     "imo": "09999311",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "4720-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09409326",
@@ -3951,35 +3780,35 @@
     "terminal": "TEVI",
     "voyage": "5852-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09351763",
     "name": "PONENTE",
     "imo": "09351763",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP.-35/37",
     "voyage": "5275-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09735098",
     "name": "PORT ESTRELA",
     "imo": "09735098",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "AR.12A - BG/ITA",
     "voyage": "3480-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09242089",
@@ -3993,7 +3822,7 @@
     "terminal": "29",
     "voyage": "5841-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09523146",
@@ -4007,35 +3836,21 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5195-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9523146",
-    "name": "RI GUAN FENG",
-    "imo": "9523146",
-    "status": "Esperado",
-    "eta": "25/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "TIPLAM 1/4",
-    "voyage": "5195/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09929041",
     "name": "RICHLAND BEIJING",
     "imo": "09929041",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SUG.26",
     "voyage": "3310-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09804588",
@@ -4049,49 +3864,49 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5729-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9804588",
-    "name": "ROYAL BLISS",
-    "imo": "9804588",
-    "status": "Esperado",
-    "eta": "13/12/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "16/17/19/TIPLAM",
-    "voyage": "5729/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09613862",
     "name": "SAGA FJORD",
     "imo": "09613862",
     "status": "Esperado",
-    "eta": "16/12/2026 06:00:00",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5754-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999318",
     "name": "SAGA MIGUEL",
     "imo": "09999318",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "AGEO(ILHA)",
     "voyage": "4676-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09758739",
+    "name": "SAKIZAYA LEADER",
+    "imo": "09758739",
+    "status": "Esperado",
+    "eta": "18/12/2026",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TGG",
+    "voyage": "5870-7 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09698630",
@@ -4105,7 +3920,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5853-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09698654",
@@ -4119,35 +3934,21 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5724-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09622227",
     "name": "SAN LORENZO MAERSK",
     "imo": "09622227",
     "status": "Esperado",
-    "eta": "17/12/2026 01:00:00",
+    "eta": "17/12/2026 06:30:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5662-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9622227",
-    "name": "SAN LORENZO MAERSK",
-    "imo": "9622227",
-    "status": "Esperado",
-    "eta": "17/12/2026 01:00:00",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "EMBRAPORT",
-    "voyage": "5662/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09622253",
@@ -4161,7 +3962,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5734-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09793911",
@@ -4175,7 +3976,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5463-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09295361",
@@ -4189,7 +3990,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5807-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09786736",
@@ -4203,63 +4004,49 @@
     "terminal": "B.T.P. 1",
     "voyage": "5411-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9786736",
-    "name": "SAO PAULO EXPRESS",
-    "imo": "9786736",
-    "status": "Esperado",
-    "eta": "18/12/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP",
-    "voyage": "5411/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09675456",
     "name": "SASEBO ECO",
     "imo": "09675456",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "39",
     "voyage": "5765-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09364332",
     "name": "SAVEIROS FRAGATA",
     "imo": "09364332",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "5602-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09258387",
     "name": "SAVEIROS GAIVOTA",
     "imo": "09258387",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "4715-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09451707",
@@ -4273,7 +4060,7 @@
     "terminal": "ALAMOA",
     "voyage": "5608-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09717345",
@@ -4287,7 +4074,7 @@
     "terminal": "TEG",
     "voyage": "5659-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09713351",
@@ -4301,7 +4088,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5834-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09407158",
@@ -4315,35 +4102,21 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5820-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09273301",
     "name": "SEASTAR VIRTUS",
     "imo": "09273301",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
-    "voyage": "5521-2 2026",
+    "voyage": "5509-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "09387138",
-    "name": "SEAWAYS MIRAGE",
-    "imo": "09387138",
-    "status": "Esperado",
-    "eta": "12/12/2026 13:30:00",
-    "ata": "",
-    "etb": "",
-    "atb": "",
-    "terminal": "ALAMOA",
-    "voyage": "5628-1 2026",
-    "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09602875",
@@ -4357,7 +4130,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5398-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09607095",
@@ -4371,21 +4144,21 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5693-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09792462",
     "name": "SOTKA",
     "imo": "09792462",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "USIMINAS",
     "voyage": "5799-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09792008",
@@ -4399,7 +4172,7 @@
     "terminal": "ILHA",
     "voyage": "5825-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09693757",
@@ -4413,7 +4186,7 @@
     "terminal": "20/21",
     "voyage": "5757-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09493224",
@@ -4427,7 +4200,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5695-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09719549",
@@ -4441,7 +4214,7 @@
     "terminal": "23",
     "voyage": "5759-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09964857",
@@ -4455,21 +4228,21 @@
     "terminal": "TEG",
     "voyage": "5848-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09964895",
     "name": "STAR THETIS",
     "imo": "09964895",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "16/17-19",
     "voyage": "5772-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09461142",
@@ -4483,7 +4256,7 @@
     "terminal": "15",
     "voyage": "5818-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09628817",
@@ -4497,7 +4270,21 @@
     "terminal": "CAIS SABOO",
     "voyage": "5321-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "09794446",
+    "name": "STI JARDINS",
+    "imo": "09794446",
+    "status": "Esperado",
+    "eta": "18/12/2026",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "ALAMOA",
+    "voyage": "5869-9 2026",
+    "source": "APS — Navios esperados: Carga",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09762871",
@@ -4511,7 +4298,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5642-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09274317",
@@ -4525,21 +4312,7 @@
     "terminal": "ALAMOA",
     "voyage": "5732-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9274317",
-    "name": "STOLT VIRTUE",
-    "imo": "9274317",
-    "status": "Esperado",
-    "eta": "21/12/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "ALAMOA 3/4",
-    "voyage": "5732/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01085813",
@@ -4553,7 +4326,7 @@
     "terminal": "TERMAG",
     "voyage": "5539-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01096379",
@@ -4567,7 +4340,7 @@
     "terminal": "CODESP-RUA",
     "voyage": "5808-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09920069",
@@ -4581,35 +4354,35 @@
     "terminal": "ILHA",
     "voyage": "5671-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09331402",
     "name": "TARUCA (REB)",
     "imo": "09331402",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "ALAMOA",
     "voyage": "5182-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999188",
     "name": "TEMPESTADE C",
     "imo": "09999188",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "2642-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09447859",
@@ -4623,7 +4396,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5433-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09613769",
@@ -4637,49 +4410,35 @@
     "terminal": "TGG-CTRLE",
     "voyage": "5515-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9613769",
-    "name": "THEOTOKOS S",
-    "imo": "9613769",
-    "status": "Esperado",
-    "eta": "15/11/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "CUTRALE",
-    "voyage": "5515/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09979333",
     "name": "THERESA BREEZE",
     "imo": "09979333",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "16/17-19",
     "voyage": "5694-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01053585",
     "name": "TINOS EXPRESS",
     "imo": "01053585",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5664-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01056991",
@@ -4693,7 +4452,7 @@
     "terminal": "ILHA",
     "voyage": "5813-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01035777",
@@ -4707,49 +4466,21 @@
     "terminal": "ALAMOA",
     "voyage": "5654-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "1035777",
-    "name": "TP PROGRESS",
-    "imo": "1035777",
-    "status": "Esperado",
-    "eta": "11/12/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "ALAMOA 1",
-    "voyage": "5654/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09286621",
     "name": "TRAMP LADY",
     "imo": "09286621",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "16/17-19",
     "voyage": "5599-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9286621",
-    "name": "TRAMP LADY",
-    "imo": "9286621",
-    "status": "Esperado",
-    "eta": "18/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "16/17/19",
-    "voyage": "5599/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09610236",
@@ -4763,7 +4494,7 @@
     "terminal": "35/37",
     "voyage": "5753-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09999154",
@@ -4777,35 +4508,21 @@
     "terminal": "CAIS SABOO",
     "voyage": "5722-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9999154",
-    "name": "TS 4",
-    "imo": "9999154",
-    "status": "Esperado",
-    "eta": "11/12/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "SABOO 3",
-    "voyage": "5722/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09370044",
     "name": "UNITY",
     "imo": "09370044",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "23",
     "voyage": "5607-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09725586",
@@ -4819,63 +4536,49 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5842-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09125956",
     "name": "UTRECHT",
     "imo": "09125956",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "CODESP-RUA",
     "voyage": "3673-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09628154",
     "name": "VALOR",
     "imo": "09628154",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5512-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09625396",
     "name": "VICENTE PINZÓN",
     "imo": "09625396",
     "status": "Esperado",
-    "eta": "17/12/2026 16:00:00",
+    "eta": "17/12/2026 04:50:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "B.T.P. 1",
     "voyage": "5408-1 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9625396",
-    "name": "VICENTE PINZÓN",
-    "imo": "9625396",
-    "status": "Esperado",
-    "eta": "17/12/2026 16:00:00",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP/EMBRAPORT",
-    "voyage": "5408/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01067029",
@@ -4889,7 +4592,7 @@
     "terminal": "12A-13/14-20/21",
     "voyage": "4726-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09448322",
@@ -4903,21 +4606,7 @@
     "terminal": "ALAMOA",
     "voyage": "5798-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9448322",
-    "name": "VORIAS",
-    "imo": "9448322",
-    "status": "Esperado",
-    "eta": "20/12/2026",
-    "ata": "17/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "ALAMOA 1",
-    "voyage": "5798/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09255244",
@@ -4931,7 +4620,7 @@
     "terminal": "ALAMOA",
     "voyage": "5788-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09694593",
@@ -4945,77 +4634,77 @@
     "terminal": "TECON",
     "voyage": "5830-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09654464",
     "name": "WIELAND",
     "imo": "09654464",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "EPORT 1/TECON 1",
     "voyage": "4989-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01144372",
     "name": "WS CANOPUS",
     "imo": "01144372",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "5574-9 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "01078937",
     "name": "WS CAPELLA",
     "imo": "01078937",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "5074-6 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "08650473",
     "name": "WS ZEUS",
     "imo": "08650473",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SAIPEN",
     "voyage": "4522-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09494371",
     "name": "WU ZHU HAI",
     "imo": "09494371",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "16/12/2026 20:45:00",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "12A-13/14-20/21",
     "voyage": "5784-3 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09254575",
@@ -5029,7 +4718,7 @@
     "terminal": "T.E.A.G.",
     "voyage": "5725-7 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09630420",
@@ -5043,21 +4732,7 @@
     "terminal": "B.T.P. 1",
     "voyage": "5438-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "9630420",
-    "name": "XIAMEN EXPRESS",
-    "imo": "9630420",
-    "status": "Esperado",
-    "eta": "15/11/2026",
-    "ata": "16/12/2026",
-    "etb": "",
-    "atb": "",
-    "terminal": "BTP",
-    "voyage": "5438/2026",
-    "source": "APS — Atracações programadas",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09262118",
@@ -5071,21 +4746,21 @@
     "terminal": "TECON",
     "voyage": "5839-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09591818",
     "name": "XIN HAI TONG 803",
     "imo": "09591818",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "TGG",
     "voyage": "5769-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09312573",
@@ -5099,7 +4774,7 @@
     "terminal": "TECON",
     "voyage": "5747-- 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09250165",
@@ -5113,7 +4788,7 @@
     "terminal": "ILHA",
     "voyage": "5544-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09734721",
@@ -5127,7 +4802,7 @@
     "terminal": "38",
     "voyage": "5862-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09514341",
@@ -5141,7 +4816,7 @@
     "terminal": "16/17",
     "voyage": "5826-8 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09660011",
@@ -5155,21 +4830,21 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5837-0 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09990167",
     "name": "YU AN",
     "imo": "09990167",
     "status": "Esperado",
-    "eta": "18/11/2026",
+    "eta": "17/12/2026",
     "ata": "",
     "etb": "",
     "atb": "",
     "terminal": "SUG.26",
     "voyage": "5581-5 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09523196",
@@ -5183,7 +4858,7 @@
     "terminal": "38",
     "voyage": "5810-4 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "09710220",
@@ -5197,7 +4872,7 @@
     "terminal": "TECON",
     "voyage": "5816-2 2026",
     "source": "APS — Navios esperados: Carga",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ALESSIA-PROGRAMADO",
@@ -5211,7 +4886,7 @@
     "terminal": "TECON",
     "voyage": "5376-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "AMAZON-VICTORY",
@@ -5228,7 +4903,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "AMIS-NATURE",
@@ -5245,7 +4920,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ANDROMEDA",
@@ -5262,11 +4937,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "ARGONAUT-PROGRAMADO",
-    "name": "ARGONAUT PROGRAMADO",
+    "id": "ARGONAUT",
+    "name": "ARGONAUT",
     "imo": "",
     "status": "Fundeado",
     "eta": "13/12/2026 22:36:00",
@@ -5276,7 +4951,10 @@
     "terminal": "TGG",
     "voyage": "5771-9 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BASIC-PROGRESS",
@@ -5293,11 +4971,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "BBC-CLARA",
-    "name": "BBC CLARA",
+    "id": "BBC-CLARA-PROGRAMADO",
+    "name": "BBC CLARA PROGRAMADO",
     "imo": "",
     "status": "Fundeado",
     "eta": "11/12/2026 09:40:00",
@@ -5307,14 +4985,11 @@
     "terminal": "CODESP-TECONDI",
     "voyage": "5525-8 2026",
     "source": "APS — Navios Fundeados",
-    "sources": [
-      "APS — Navios esperados: Carga"
-    ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "BELAFONTE-PROGRAMADO",
-    "name": "BELAFONTE PROGRAMADO",
+    "id": "BELAFONTE",
+    "name": "BELAFONTE",
     "imo": "",
     "status": "Fundeado",
     "eta": "13/12/2026 09:00:00",
@@ -5324,7 +4999,10 @@
     "terminal": "TGG",
     "voyage": "5652-0 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BERGE-RYSY-PROGRAMADO",
@@ -5338,7 +5016,7 @@
     "terminal": "19",
     "voyage": "5797-8 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BOLD-OCEAN",
@@ -5355,7 +5033,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BOSTON-TRADER",
@@ -5372,7 +5050,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BOW-FORTUNE",
@@ -5389,11 +5067,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "BOW-OCELOT-PROGRAMADO",
-    "name": "BOW OCELOT PROGRAMADO",
+    "id": "BOW-OCELOT",
+    "name": "BOW OCELOT",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 14:30:00",
@@ -5403,7 +5081,10 @@
     "terminal": "ALAMOA",
     "voyage": "5537-6 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BUBBA-BOOSH",
@@ -5420,7 +5101,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "BUENAVISTA",
@@ -5437,7 +5118,7 @@
     "sources": [
       "APS — Navios esperados: Passageiros"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CANADA-EXPRESS",
@@ -5454,7 +5135,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CAP-SAN-TAINARO",
@@ -5471,11 +5152,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "CAPE-KORTIA-PROGRAMADO",
-    "name": "CAPE KORTIA PROGRAMADO",
+    "id": "CAPE-KORTIA",
+    "name": "CAPE KORTIA",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 05:30:00",
@@ -5485,11 +5166,14 @@
     "terminal": "TECON",
     "voyage": "5567-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "CASTILLO-DE-HERRERA-REB-",
-    "name": "CASTILLO DE HERRERA (REB)",
+    "id": "CASTILLO-DE-HERRERA-REB-PROGRAMADO",
+    "name": "CASTILLO DE HERRERA (REB) PROGRAMADO",
     "imo": "",
     "status": "Fundeado",
     "eta": "13/12/2026 17:00:00",
@@ -5499,10 +5183,24 @@
     "terminal": "AGEO(ILHA)",
     "voyage": "5701-- 2026",
     "source": "APS — Navios Fundeados",
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "CERRADO",
+    "name": "CERRADO",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "16/12/2026 16:12:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "ILHA",
+    "voyage": "5828-- 2026",
+    "source": "APS — Navios Fundeados",
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CLARITY",
@@ -5519,7 +5217,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CMA-CGM-FRANCOISE-SAGAN-PROGRAMADO",
@@ -5533,7 +5231,7 @@
     "terminal": "TECON",
     "voyage": "5782-- 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CMA-CGM-SILVER-PROGRAMADO",
@@ -5547,7 +5245,7 @@
     "terminal": "TECON",
     "voyage": "5718-- 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "COSCO-SHIPPING-HONOR-PROGRAMADO",
@@ -5561,7 +5259,7 @@
     "terminal": "35/37",
     "voyage": "5777-7 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "COSCO-SHIPPING-JIN-XIU-PROGRAMADO",
@@ -5575,7 +5273,24 @@
     "terminal": "35/37",
     "voyage": "5485-6 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "COSTA-DIADEMA",
+    "name": "COSTA DIADEMA",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "17/12/2026 07:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "PASSAGEIROS",
+    "voyage": "3839-5 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Passageiros"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CSK-UNITY-PROGRAMADO",
@@ -5589,7 +5304,7 @@
     "terminal": "39",
     "voyage": "5719-7 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CSPC-ARIES",
@@ -5606,11 +5321,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "CSPC-JADE-PROGRAMADO",
-    "name": "CSPC JADE PROGRAMADO",
+    "id": "CSPC-JADE",
+    "name": "CSPC JADE",
     "imo": "",
     "status": "Fundeado",
     "eta": "04/12/2026 13:12:00",
@@ -5620,7 +5335,10 @@
     "terminal": "EPORT 2",
     "voyage": "5486-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CSPC-PISCES",
@@ -5637,7 +5355,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CSPC-RUBY",
@@ -5651,7 +5369,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5324-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CSPC-VENUS-PROGRAMADO",
@@ -5665,7 +5383,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5548-8 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "CYTA",
@@ -5682,7 +5400,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "DAT-VENUS",
@@ -5699,7 +5417,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "DOCHUDSON-PROGRAMADO",
@@ -5713,11 +5431,11 @@
     "terminal": "35/37",
     "voyage": "5764-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "DOUKATO-PROGRAMADO",
-    "name": "DOUKATO PROGRAMADO",
+    "id": "DOUKATO",
+    "name": "DOUKATO",
     "imo": "",
     "status": "Fundeado",
     "eta": "15/12/2026 20:30:00",
@@ -5727,7 +5445,10 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5801-5 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "DRINA-S",
@@ -5744,7 +5465,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "DUSSELDORF-EXPRESS",
@@ -5761,7 +5482,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ELLA-PROGRAMADO",
@@ -5775,7 +5496,7 @@
     "terminal": "CAIS SABOO",
     "voyage": "5609-7 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ERIETTA-PROGRAMADO",
@@ -5789,7 +5510,7 @@
     "terminal": "TEAG/38",
     "voyage": "5760-7 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ETERNITY-DIVA",
@@ -5806,7 +5527,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "EVGENIA-K",
@@ -5823,7 +5544,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "FEDERAL-BISCAY",
@@ -5840,7 +5561,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GENERAL-GUISAN",
@@ -5857,7 +5578,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GENTLE-LEADER-PROGRAMADO",
@@ -5871,11 +5592,11 @@
     "terminal": "TEVI",
     "voyage": "5749-3 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "GENTLE-SEAS",
-    "name": "GENTLE SEAS",
+    "id": "GENTLE-SEAS-PROGRAMADO",
+    "name": "GENTLE SEAS PROGRAMADO",
     "imo": "",
     "status": "Fundeado",
     "eta": "29/11/2026 10:00:00",
@@ -5885,10 +5606,7 @@
     "terminal": "CAIS SABOO",
     "voyage": "5451-4 2026",
     "source": "APS — Navios Fundeados",
-    "sources": [
-      "APS — Navios esperados: Carga"
-    ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GRACE-C",
@@ -5905,7 +5623,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GRANDE-GUINEA",
@@ -5922,11 +5640,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "GRANDE-LAGOS-PROGRAMADO",
-    "name": "GRANDE LAGOS PROGRAMADO",
+    "id": "GRANDE-LAGOS",
+    "name": "GRANDE LAGOS",
     "imo": "",
     "status": "Fundeado",
     "eta": "15/12/2026 21:35:00",
@@ -5936,7 +5654,10 @@
     "terminal": "CAIS SABOO",
     "voyage": "5597-9 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GREEN-NAGOYA",
@@ -5953,7 +5674,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "GUAJARA",
@@ -5970,7 +5691,7 @@
     "sources": [
       "APS — Navios esperados: Passageiros"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "HOEGH-GIANT",
@@ -5987,7 +5708,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "HYUNDAI-FAITH-PROGRAMADO",
@@ -6001,7 +5722,7 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5789-5 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "INDIAN-SOLIDARITY-PROGRAMADO",
@@ -6015,7 +5736,7 @@
     "terminal": "16/17-19",
     "voyage": "5726-3 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "IONIAN-SEA-PROGRAMADO",
@@ -6029,7 +5750,7 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5576-1 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "IONIC-KALLIRHOE",
@@ -6046,7 +5767,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "IONIC-KIZUNA",
@@ -6063,7 +5784,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "JAKARTA-PROGRAMADO",
@@ -6077,7 +5798,21 @@
     "terminal": "ALAMOA",
     "voyage": "5613-4 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "JAPIN-ARROW-PROGRAMADO",
+    "name": "JAPIN ARROW PROGRAMADO",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "17/12/2026 09:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "EPORT 1/TECON 1",
+    "voyage": "5516-9 2026",
+    "source": "APS — Navios Fundeados",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "JOYCE",
@@ -6094,7 +5829,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "KEN-WAVE-PROGRAMADO",
@@ -6108,7 +5843,7 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5503-4 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "KLARA",
@@ -6125,7 +5860,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "KOSZALIN",
@@ -6142,7 +5877,24 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "KOUROS-QUEEN",
+    "name": "KOUROS QUEEN",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "16/12/2026 21:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TEG",
+    "voyage": "5809-6 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "LAEM-CHABANG-EXPRESS",
@@ -6159,11 +5911,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "LOG-IN-PANTANAL-REB-PROGRAMADO",
-    "name": "LOG-IN PANTANAL (REB) PROGRAMADO",
+    "id": "LOG-IN-PANTANAL-REB-",
+    "name": "LOG-IN PANTANAL (REB)",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 11:30:00",
@@ -6173,7 +5925,10 @@
     "terminal": "TECON",
     "voyage": "5531-8 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MAERSK-MONTE-ALEGRE-PROGRAMADO",
@@ -6187,11 +5942,11 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5390-5 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "MAERSK-PANGANI-PROGRAMADO",
-    "name": "MAERSK PANGANI PROGRAMADO",
+    "id": "MAERSK-PANGANI",
+    "name": "MAERSK PANGANI",
     "imo": "",
     "status": "Fundeado",
     "eta": "15/12/2026 10:18:00",
@@ -6201,11 +5956,14 @@
     "terminal": "B.T.P. 1",
     "voyage": "5417-- 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "MALAMIR-PROGRAMADO",
-    "name": "MALAMIR PROGRAMADO",
+    "id": "MALAMIR",
+    "name": "MALAMIR",
     "imo": "",
     "status": "Fundeado",
     "eta": "06/12/2026 12:38:00",
@@ -6215,11 +5973,14 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5553-1 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "MARINOULA-PROGRAMADO",
-    "name": "MARINOULA PROGRAMADO",
+    "id": "MARINOULA",
+    "name": "MARINOULA",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 05:45:00",
@@ -6229,7 +5990,10 @@
     "terminal": "20/21",
     "voyage": "5717-4 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MARY-GORGIAS",
@@ -6246,11 +6010,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "MELISSUS-PROGRAMADO",
-    "name": "MELISSUS PROGRAMADO",
+    "id": "MELISSUS",
+    "name": "MELISSUS",
     "imo": "",
     "status": "Fundeado",
     "eta": "14/12/2026 08:30:00",
@@ -6260,11 +6024,14 @@
     "terminal": "16/17-19",
     "voyage": "5442-5 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "MERCOSUL-GUARUJ-CMA-CGM-PROGRAMADO",
-    "name": "MERCOSUL GUARUJÁ (CMA CGM PROGRAMADO",
+    "id": "MERCOSUL-GUARUJ-CMA-CGM",
+    "name": "MERCOSUL GUARUJÁ (CMA CGM",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 03:40:00",
@@ -6274,7 +6041,10 @@
     "terminal": "TECON",
     "voyage": "5584-4 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ML-SWALLOW",
@@ -6291,7 +6061,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MSC-AINO",
@@ -6308,7 +6078,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "MSC-BUSAN-VIII",
@@ -6325,11 +6095,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "MSC-DAKAR-X-PROGRAMADO",
-    "name": "MSC DAKAR X PROGRAMADO",
+    "id": "MSC-DAKAR-X",
+    "name": "MSC DAKAR X",
     "imo": "",
     "status": "Fundeado",
     "eta": "12/12/2026 15:36:00",
@@ -6339,11 +6109,48 @@
     "terminal": "B.T.P. 1",
     "voyage": "5507-0 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "NC-BREDA-REB-S-L-PROGRAMADO",
-    "name": "NC BREDA (REB S/L) PROGRAMADO",
+    "id": "MSC-MIGSAN",
+    "name": "MSC MIGSAN",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "16/12/2026 21:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "B.T.P. 1",
+    "voyage": "5638-7 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "MSC-MUSICA",
+    "name": "MSC MUSICA",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "17/12/2026 06:30:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "PASSAGEIROS",
+    "voyage": "5103-6 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Passageiros"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "NC-BREDA-REB-S-L-",
+    "name": "NC BREDA (REB S/L)",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 08:00:00",
@@ -6353,7 +6160,24 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5384-5 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "NORD-SATURN",
+    "name": "NORD SATURN",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "12/12/2026 08:00:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "TEG",
+    "voyage": "5575-5 2026",
+    "source": "APS — Navios Fundeados",
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "NORTH-ISLAND",
@@ -6370,7 +6194,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "OCEANIA-GRAECA",
@@ -6387,11 +6211,28 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "ONE-MAGDALENA-PROGRAMADO",
-    "name": "ONE MAGDALENA PROGRAMADO",
+    "id": "OKEANIS",
+    "name": "OKEANIS",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "17/12/2026 06:45:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "20/21",
+    "voyage": "5756-0 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "ONE-MAGDALENA",
+    "name": "ONE MAGDALENA",
     "imo": "",
     "status": "Fundeado",
     "eta": "14/12/2026 14:00:00",
@@ -6401,7 +6242,27 @@
     "terminal": "B.T.P. 1",
     "voyage": "5426-0 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "ORANGE-SUN",
+    "name": "ORANGE SUN",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "16/12/2026 15:54:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "CUTRALE",
+    "voyage": "5579-- 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ORFA",
@@ -6418,7 +6279,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "OURO-DO-BRASIL",
@@ -6435,7 +6296,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "PALLADA",
@@ -6449,7 +6310,24 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5650-7 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "PARAGON",
+    "name": "PARAGON",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "16/12/2026 16:50:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "23",
+    "voyage": "5775-4 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "PEACE-BAND",
@@ -6466,11 +6344,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "PETALAS-PROGRAMADO",
-    "name": "PETALAS PROGRAMADO",
+    "id": "PETALAS",
+    "name": "PETALAS",
     "imo": "",
     "status": "Fundeado",
     "eta": "05/12/2026 15:06:00",
@@ -6480,11 +6358,14 @@
     "terminal": "35/37",
     "voyage": "5557-7 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "PETREL-ARROW-PROGRAMADO",
-    "name": "PETREL ARROW PROGRAMADO",
+    "id": "PETREL-ARROW",
+    "name": "PETREL ARROW",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 10:36:00",
@@ -6494,7 +6375,10 @@
     "terminal": "EPORT 1/TECON 1",
     "voyage": "5460-3 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "PHENOMENAL-DIVA",
@@ -6511,11 +6395,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "RI-GUAN-FENG-PROGRAMADO",
-    "name": "RI GUAN FENG PROGRAMADO",
+    "id": "RI-GUAN-FENG",
+    "name": "RI GUAN FENG",
     "imo": "",
     "status": "Fundeado",
     "eta": "26/11/2026 17:18:00",
@@ -6525,11 +6409,14 @@
     "terminal": "ULTRAFERTIL",
     "voyage": "5195-8 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "ROYAL-BLISS-PROGRAMADO",
-    "name": "ROYAL BLISS PROGRAMADO",
+    "id": "ROYAL-BLISS",
+    "name": "ROYAL BLISS",
     "imo": "",
     "status": "Fundeado",
     "eta": "13/12/2026 20:15:00",
@@ -6539,7 +6426,27 @@
     "terminal": "ULTRAF - 16/17",
     "voyage": "5729-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "SAN-LORENZO-MAERSK",
+    "name": "SAN LORENZO MAERSK",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "17/12/2026 06:30:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "EPORT 1/TECON 1",
+    "voyage": "5662-5 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "SEA-LEOPARD",
@@ -6556,7 +6463,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "SEA-UNITY",
@@ -6573,24 +6480,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
-  },
-  {
-    "id": "SEAWAYS-MIRAGE",
-    "name": "SEAWAYS MIRAGE",
-    "imo": "",
-    "status": "Fundeado",
-    "eta": "12/12/2026 13:30:00",
-    "ata": "",
-    "etb": "",
-    "atb": "",
-    "terminal": "ALAMOA",
-    "voyage": "5628-1 2026",
-    "source": "APS — Navios Fundeados",
-    "sources": [
-      "APS — Navios esperados: Carga"
-    ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "SSI-EXCELLENT",
@@ -6607,7 +6497,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "ST-OLGA",
@@ -6624,7 +6514,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "STAR-TRADER",
@@ -6641,7 +6531,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "STELLAR-TRADER",
@@ -6658,7 +6548,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "STINGER",
@@ -6675,11 +6565,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "STOLT-VIRTUE-PROGRAMADO",
-    "name": "STOLT VIRTUE PROGRAMADO",
+    "id": "STOLT-VIRTUE",
+    "name": "STOLT VIRTUE",
     "imo": "",
     "status": "Fundeado",
     "eta": "14/12/2026 15:30:00",
@@ -6689,7 +6579,10 @@
     "terminal": "ALAMOA",
     "voyage": "5732-3 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "STRIVE-DIVA",
@@ -6706,7 +6599,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "TAHO-MIRACLE",
@@ -6723,11 +6616,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "THEOTOKOS-S-PROGRAMADO",
-    "name": "THEOTOKOS S PROGRAMADO",
+    "id": "THEOTOKOS-S",
+    "name": "THEOTOKOS S",
     "imo": "",
     "status": "Fundeado",
     "eta": "16/12/2026 06:00:00",
@@ -6737,11 +6630,14 @@
     "terminal": "TGG-CTRLE",
     "voyage": "5515-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "TP-PROGRESS-PROGRAMADO",
-    "name": "TP PROGRESS PROGRAMADO",
+    "id": "TP-PROGRESS",
+    "name": "TP PROGRESS",
     "imo": "",
     "status": "Fundeado",
     "eta": "11/12/2026 17:00:00",
@@ -6751,11 +6647,14 @@
     "terminal": "ALAMOA",
     "voyage": "5654-2 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "TS-4-PROGRAMADO",
-    "name": "TS 4 PROGRAMADO",
+    "id": "TS-4",
+    "name": "TS 4",
     "imo": "",
     "status": "Fundeado",
     "eta": "10/12/2026 07:00:00",
@@ -6765,7 +6664,27 @@
     "terminal": "CAIS SABOO",
     "voyage": "5722-8 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "VICENTE-PINZ-N",
+    "name": "VICENTE PINZÓN",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "17/12/2026 04:50:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "B.T.P. 1",
+    "voyage": "5408-1 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "VILLA-GERMANA",
@@ -6782,11 +6701,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "VORIAS-PROGRAMADO",
-    "name": "VORIAS PROGRAMADO",
+    "id": "VORIAS",
+    "name": "VORIAS",
     "imo": "",
     "status": "Fundeado",
     "eta": "15/12/2026 02:00:00",
@@ -6796,7 +6715,10 @@
     "terminal": "ALAMOA",
     "voyage": "5798-4 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "WHITE-CONDOR-I",
@@ -6813,7 +6735,24 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
+  },
+  {
+    "id": "WU-ZHU-HAI",
+    "name": "WU ZHU HAI",
+    "imo": "",
+    "status": "Fundeado",
+    "eta": "16/12/2026 20:45:00",
+    "ata": "",
+    "etb": "",
+    "atb": "",
+    "terminal": "12A-13/14-20/21",
+    "voyage": "5784-3 2026",
+    "source": "APS — Navios Fundeados",
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "WUZHOU-STAR",
@@ -6830,11 +6769,11 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
-    "id": "XIAMEN-EXPRESS-PROGRAMADO",
-    "name": "XIAMEN EXPRESS PROGRAMADO",
+    "id": "XIAMEN-EXPRESS",
+    "name": "XIAMEN EXPRESS",
     "imo": "",
     "status": "Fundeado",
     "eta": "15/12/2026 18:21:00",
@@ -6844,7 +6783,10 @@
     "terminal": "B.T.P. 1",
     "voyage": "5438-8 2026",
     "source": "APS — Navios Fundeados",
-    "updatedAt": "17/12/2026 08:57:28"
+    "sources": [
+      "APS — Navios esperados: Carga"
+    ],
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "YANGON",
@@ -6861,7 +6803,7 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   },
   {
     "id": "YANGZE-19",
@@ -6878,6 +6820,6 @@
     "sources": [
       "APS — Navios esperados: Carga"
     ],
-    "updatedAt": "17/12/2026 08:57:28"
+    "updatedAt": "17/12/2026 15:42:54"
   }
 ]
